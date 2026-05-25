@@ -112,14 +112,6 @@ Change the base URL in `lib/core/api.dart`:
 static const _base = 'http://127.0.0.1:8000/api';
 ```
 
----
-
-## Backend Repository
-
-The backend (FastAPI + OR-Tools + SQL Server) is in a separate repository:
-[ScheduleAI Backend](https://github.com/Narayanprasai) — link TBD
-
----
 
 ## Constraints Modelled (Backend)
 
